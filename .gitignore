@@ -50,7 +50,4 @@ app.*.map.json
 settings_aar.gradle
 .last_build_id
 node_modules
-.env
-.env.*
-.env.local
-.env.production
+config.bat
